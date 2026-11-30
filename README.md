@@ -30,13 +30,13 @@ brew install jchonig/casks/graywolf
 
 ## Development
 
-| Target           | What it does                                                  |
-|------------------|----------------------------------------------------------------|
-| `make style`     | Check cask/formula style (run before committing)              |
-| `make style-fix` | Auto-correct style issues                                     |
-| `make audit`     | Audit casks and formulae (requires the tap to be registered)  |
-| `make test`      | Full test suite: style + audit                                |
-| `make update`    | Fetch latest versions and update all cask and formula files   |
+| Target           | What it does                                         |
+| ---------------- | ---------------------------------------------------- |
+| `make style`     | Check cask/formula style (run before committing)     |
+| `make style-fix` | Auto-correct style issues                            |
+| `make audit`     | Audit casks and formulae (needs the tap registered)  |
+| `make test`      | Full test suite: style + audit                       |
+| `make update`    | Update all casks and formulae to the latest versions |
 
 A pre-commit hook runs `make style` automatically. If it fails, run
 `make style-fix` to auto-correct, then re-stage the fixed files.
@@ -45,6 +45,12 @@ CI runs `make test` on every push or pull request that touches a cask or
 formula file. `make update` is run daily by CI and can also be run locally;
 scripts that cannot reach their upstream (e.g. due to network restrictions)
 skip silently.
+
+[Renovate](https://docs.renovatebot.com) (`renovate.json`) opens pull
+requests for the GitHub Actions in the workflows, pinned by digest.
+`Homebrew/actions` and `jchonig/workflows` stay on `@main`. Renovate
+leaves the casks and formulae alone: `make update` regenerates them
+from the `.rb.in` templates.
 
 ## AntScope2
 
