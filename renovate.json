@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "pinDigests": true,
+  "homebrew": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "description": "Keep Homebrew/actions and the shared workflows at @main",
+      "matchPackageNames": ["Homebrew/actions", "jchonig/workflows"],
+      "pinDigests": false
+    }
+  ]
+}
