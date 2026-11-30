@@ -10,12 +10,12 @@ class Fetchbox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jchonig/docker-fetchbox/releases/download/v0.4.13/fetchbox-darwin-arm64.tar.gz"
-      sha256 "3dbfae870c7fa4428d51f120496e961737ffa25025653ebe05d8b695d79d476c"
+      url "https://github.com/jchonig/docker-fetchbox/releases/download/v0.5.0/fetchbox-darwin-arm64.tar.gz"
+      sha256 "b27a958a3ec00ae2fd7dac3029b3c710fbb1deb90231cbfccb91ff02a312e534"
     end
     on_intel do
-      url "https://github.com/jchonig/docker-fetchbox/releases/download/v0.4.13/fetchbox-darwin-amd64.tar.gz"
-      sha256 "52df399d496b34b62ee53aadcb06d5d068f12195f56f4e145118da3ddbe37268"
+      url "https://github.com/jchonig/docker-fetchbox/releases/download/v0.5.0/fetchbox-darwin-amd64.tar.gz"
+      sha256 "5129785c7b2a33975273b27c907f44d63000fc6b48da05f958a21d69bdaa9a3b"
     end
   end
 
