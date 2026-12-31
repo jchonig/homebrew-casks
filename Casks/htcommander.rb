@@ -1,6 +1,6 @@
 cask "htcommander" do
-  version "0.2.18"
-  sha256 "8ca85b81b14a7231b2a4055ed20496ea827e8b18f8a7548d3b4bfc06c736c8a1"
+  version "0.2.19"
+  sha256 "95f051c1b2462fec7887d5a1e591695bacf36ea130a4b1a3555e8a6fa2ca5ac6"
 
   url "https://github.com/Ylianst/HTCommander/releases/download/v#{version}/HTCommander.dmg"
   name "Handi-Talky Commander"
